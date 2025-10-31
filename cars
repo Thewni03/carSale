@@ -1,0 +1,39 @@
+<html>
+<title>contact</title>
+<head>
+<style>
+h1{
+text-align:center;
+font-size:45;
+font-family:fantasy , papyrus;
+color:#031273;
+}
+img{
+    padding-top:10px;
+    position:relative;
+    margin:30px auto 0;
+    overflow: hidden;
+    float:right;
+</style>
+<h1>CONTACT INFO</h1>
+</head>
+<body style="background-color:#7cb45c;">
+<img src="automart a.jpg" width='800' height='500' alt="contact">
+<form method ='input'name='get'>
+<font color='#10091d' size='5'>First Name<input type='text' name='st'></font><br><br>
+<font color='#10091d' size='5'>Last Name<input type='text' name='st'></font><br><br>
+<font color='#10091d' size='5'>Contact number <input type='text' name='st'></font><br><br>
+<font color='#10091d' size='5'>Vehical Number<input type='text' name='st'></font><br><br>
+<font color='#10091d' size='5'>select The Vehical category :</font>
+<selet name='vehical' type='drop down box'>
+<font color='#10091d' size='5'><option value='1'>small car</option></font>
+<font color='#10091d' size='5'><option value='2'>sedan</option></font>
+<font color='#10091d' size='5'><option value='3'>Van</option></font>
+</select><br><br>
+<font color='#10091d' size='5'>clear <input type='reset' name='clear' value='clear'></font>
+<font color='#10091d' size='5'>submit<input type='submit' name='clear' value='submit'></font>
+</body>
+</html>
+
+
+
