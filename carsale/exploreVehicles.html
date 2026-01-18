@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Vehicles</title>
+  <link rel="stylesheet" href="exploreVehicles.css">
+  <script defer src="filter.js"></script>
+</head>
+
+<body>
+  <nav>
+    <a href="#">Home</a>
+    <a href="exploreVehicles.html">Explore Vehicles</a>
+    <a href="whyus.html">Why Choose Us?</a>
+    <a href="learncars.html">Learn More</a>
+  </nav>
+
+  <section class="filters">
+    <h2>Find Your Perfect Ride</h2>
+    <div class="filter-controls">
+      <!-- Brand Filter -->
+      <select id="brandFilter">
+        <option value="all">All Brands</option>
+        <option value="jeep">Jeep</option>
+        <option value="mercedes">Mercedes-Benz</option>
+        <option value="rangerover">Range Rover</option>
+        <option value="bmw">BMW</option>
+        <option value="byd">BYD</option>
+        <option value="audi">Audi</option>
+        <option value="tesla">Tesla</option>
+        <option value="porsche">Porsche</option>
+        <option value="lexus">Lexus</option>
+        <option value="ford">Ford</option>
+      </select>
+
+      <!-- Price Filter -->
+      <select id="priceFilter">
+        <option value="all">All Prices</option>
+        <option value="low">Below 10M LKR</option>
+        <option value="mid">10M – 25M LKR</option>
+        <option value="high">Above 25M LKR</option>
+      </select>
+
+      <!-- Fuel Filter -->
+      <select id="fuelFilter">
+        <option value="all">All Fuel Types</option>
+        <option value="petrol">Petrol</option>
+        <option value="diesel">Diesel</option>
+        <option value="electric">Electric</option>
+        <option value="hybrid">Hybrid</option>
+      </select>
+
+      <button id="filterBtn" class="btn">Apply Filters</button>
+    </div>
+  </section>
+
+  <section class="featured">
+    <h2>Featured Vehicles</h2>
+    <div class="vehicle-cards" id="vehicleList">
+      <div class="card1" data-brand="jeep" data-price="mid" data-fuel="diesel">
+        <img src="sedan c.jpg" alt="Jeep Wrangler">
+        <h3>Jeep Wrangler</h3>
+      </div>
+      <div class="card1" data-brand="mercedes" data-price="high" data-fuel="petrol">
+        <img src="sedan b.jpg" alt="Mercedes-Benz G-Class">
+        <h3>Mercedes-Benz G-Class</h3>
+      </div>
+      <div class="card1" data-brand="rangerover" data-price="high" data-fuel="diesel">
+        <img src="sedan a.jpg" alt="Range Rover">
+        <h3>Range Rover Sport</h3>
+      </div>
+      <div class="card1" data-brand="bmw" data-price="mid" data-fuel="petrol">
+        <img src="sedan b.jpg" alt="BMW X5">
+        <h3>BMW X5</h3>
+      </div>
+      <div class="card1" data-brand="byd" data-price="low" data-fuel="electric">
+        <img src="sedan c.jpg" alt="BYD Seal">
+        <h3>BYD Seal</h3>
+      </div>
+      <div class="card1" data-brand="audi" data-price="mid" data-fuel="petrol">
+        <img src="sedan c.jpg" alt="Audi Q8">
+        <h3>Audi Q8</h3>
+      </div>
+      <div class="card1" data-brand="tesla" data-price="high" data-fuel="electric">
+        <img src="sedan c.jpg" alt="Tesla Model Y">
+        <h3>Tesla Model Y</h3>
+      </div>
+      <div class="card1" data-brand="porsche" data-price="high" data-fuel="hybrid">
+        <img src="sedan c.jpg" alt="Porsche Cayenne">
+        <h3>Porsche Cayenne</h3>
+      </div>
+      <div class="card1" data-brand="lexus" data-price="mid" data-fuel="hybrid">
+        <img src="sedan c.jpg" alt="Lexus RX">
+        <h3>Lexus RX</h3>
+      </div>
+      <div class="card1" data-brand="ford" data-price="mid" data-fuel="electric">
+        <img src="sedan c.jpg" alt="Ford Mustang Mach-E">
+        <h3>Ford Mustang Mach-E</h3>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

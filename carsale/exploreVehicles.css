@@ -1,0 +1,181 @@
+/* Reset: remove default spacing and set box-sizing for predictable sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body: background and typography */
+  body {
+    background-color: #0D0D0D;
+    background-image: url("hero-bg.jpg");
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    font-family: 'Open Sans', sans-serif;
+    color: #F5F5F5;
+  }
+  
+  /* Navbar */
+  nav {
+    background: #000; /* Jet black */
+    display: flex;
+    justify-content: center;
+    padding: 12px 0;
+    z-index: 2;
+  }
+  
+  nav a {
+    color: #F5F5F5;
+    text-decoration: none;
+    margin: 0 18px;
+    padding: 5px 0;
+    position: relative;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+  
+  nav a:hover {
+    color: #FFD300;
+    cursor: pointer;
+  }
+  
+  /* Filter Section */
+  .filters {
+    background: rgba(0, 0, 0, 0.7);
+    border: 1px solid rgba(255, 211, 0, 0.3);
+    color: #FFD300;
+    padding: 30px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 40px auto 20px;
+    width: 80%;
+    box-shadow: 0 4px 20px rgba(255, 211, 0, 0.1);
+  }
+  
+  .filters h2 {
+    font-size: 22px;
+    color: #FFD300;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+  
+  .filter-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .filters select,
+  .filters input,
+  .filters button {
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: 1px solid #FFD300;
+    background: #111;
+    color: #FFD300;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+  }
+  
+  .filters select:hover,
+  .filters input:hover {
+    background: #1a1a1a;
+  }
+  
+  .filters .btn {
+    background: #FFD300;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+  
+  .filters .btn:hover {
+    background: #ffe44c;
+    transform: translateY(-2px);
+  }
+  
+  /* Vehicle Cards */
+  .vehicle-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px auto;
+    width: 90%;
+  }
+  
+  .card1 {
+    background: rgba(245, 245, 245, 0.06);
+    border: 1px solid rgba(255, 211, 0, 0.1);
+    border-radius: 12px;
+    padding: 25px;
+    width: 300px;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .card1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 10px 30px rgba(255, 211, 0, 0.2);
+  }
+  
+  .card1 img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  
+  .card1 h3 {
+    color: #FFD300;
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 18px;
+  }
+  
+  .card1 p {
+    text-align: center;
+    font-size: 15px;
+    color: #ccc;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 25px;
+    background: #000;
+    color: #FFD300;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 992px) {
+    .card1 {
+      width: 45%;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    nav {
+      flex-wrap: wrap;
+      padding: 8px;
+    }
+    nav a {
+      margin: 5px 10px;
+      font-size: 14px;
+    }
+    .filters {
+      width: 90%;
+      padding: 20px;
+    }
+    .card1 {
+      width: 100%;
+      max-width: 400px;
+    }
+  }
+  

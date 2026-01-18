@@ -1,0 +1,223 @@
+/* Reset: remove default spacing and set box-sizing for predictable sizing */
+* {                                      /* Select all elements */
+    margin: 0;                           /* Remove default outer spacing */
+    padding: 0;                          /* Remove default inner spacing */
+    box-sizing: border-box;             /* Include padding/border in element width/height */
+}
+
+/* Body: background image and base layout */
+body {
+    background-image: url("hero-bg.jpg"); /* Set page background image (file in same folder) */
+    background-size: cover;               /* Scale image to cover the viewport without distortion */
+    background-position: center;          /* Center the background image horizontally & vertically */
+    background-attachment: fixed;         /* Background stays fixed while content scrolls */
+    background-repeat: no-repeat;         /* Prevent the background from repeating/tile */
+    position: relative;                   /* Create a positioned parent for ::before overlays */
+    font-family: 'Open Sans', sans-serif; /* Set the default font for the page */
+    color: #0D0D0D;                       /* Default text color (light for dark backgrounds) */
+}
+
+/* Navbar container */
+nav {
+    background: #0D0D0D;                  /* Navbar background color (deep navy) */
+    display: flex;                        /* Use flexbox for horizontal alignment of links */
+    justify-content: center;              /* Center nav links horizontally */
+    position: relative;                   /* Keep the nav positioned for the .animation element */
+    padding: 10px 0;                      /* Vertical padding: 10px, no horizontal padding */
+    z-index: 2;                           /* Ensure navbar sits above the body::before overlay */
+}
+
+/* Navbar link styles */
+nav a {
+    color: #F5F5F5;            /* Link color (pink-ish) — change to suit your brand */
+    text-decoration: none;                /* Remove underline from links */
+    margin: 0 15px;                       /* Horizontal spacing between links */
+    padding: 5px 0;                       /* Vertical padding for clickable area */
+    position: relative;                   /* Needed if we want absolute children or offsets later */
+    font-weight: bold;                    /* Make link text bold for emphasis */
+    transition: color 0.3s;               /* Smooth color transition on hover */
+    z-index: 3;                           /* Keep links above the nav animation bar */
+    font-size: 16px;                      /* Reasonable base size for navigation text */
+}
+
+/* Hover effect for nav links */
+nav a:hover {
+    color: #FFD300;                       /* Accent color on hover (teal) to indicate interactivity */
+    cursor: pointer;                      /* Show pointer cursor for clarity */
+}
+
+
+/* Hero section wrapper */
+.hero {
+    text-align: center;                   /* Center text within the hero area */
+    padding: 60px 20px;                   /* Vertical and horizontal spacing for the hero */
+    position: relative;                   /* So hero content stacks above the body overlay if needed */
+    z-index: 2;                           /* Show hero content above the body::before overlay */
+    background: rgba(0,0,0,0.0);          /* Transparent background so underlying image shows through */
+}
+
+/* Main heading in the hero */
+h1 {
+    font-size: 60px;                      /* Large headline size for strong visual impact */
+    margin-bottom: 20px;                  /* Space below the heading */
+    letter-spacing: 1px;                  /* Slight spacing between letters for sophistication */
+    color: #FFD300;                       /* Yellow/gold heading color to pop on dark background */
+    text-transform: uppercase;            /* Uppercase for a bold brand feel */
+    font-weight: 800;                     /* Extra strong weight for prominence */
+}
+
+/* Paragraphs inside the hero or general page paragraphs */
+p {
+    font-size: 20px;                      /* Comfortable reading size for descriptions */
+    margin-bottom: 30px;                  /* Space below paragraphs */
+    color: #F5F5F5;                       /* Light text color for legibility on dark backgrounds */
+    max-width: 900px;                     /* Limit line length for readability */
+    margin-left: auto;                    /* Center the paragraph block horizontally */
+    margin-right: auto;                   /* Center the paragraph block horizontally */
+    line-height: 1.5;                     /* Improve readability with generous line-height */
+}
+
+/* Generic image styling to be responsive */
+img {
+    max-width: 100%;                      /* Prevent images from exceeding container width */
+    height: auto;                         /* Maintain natural aspect ratio */
+    display: block;                       /* Remove inline spacing below images */
+}
+
+/* CTA button style used in the hero */
+.btn {
+    padding: 12px 30px;                   /* Comfortable touch target padding */
+    margin: 5px;                          /* Small gap between multiple buttons */
+    background: #FFD300;                  /* Primary call-to-action color (yellow/gold) */
+    color: #0D0D0D;                       /* Dark text on yellow for good contrast */
+    text-decoration: none;                /* Remove underline for anchor-buttons */
+    border-radius: 6px;                   /* Rounded corners for modern look */
+    font-weight: 700;                     /* Bold text to emphasize CTA */
+    transition: background 0.25s, transform 0.15s; /* Smooth hover & active transitions */
+    display: inline-block;                /* Allow padding to behave like a button */
+}
+
+/* Hover effect for primary CTA */
+.btn:hover {
+    background: #ffcc00;                  /* Slightly darker/lighter yellow on hover for feedback */
+    transform: translateY(-3px);          /* Subtle lift to indicate clickability */
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35); /* Add depth on hover */
+}
+
+/* Secondary CTA variant (darker button) */
+.btn2 {
+    background: #2b2b2b;                  /* Dark secondary button for contrast */
+    color: #F5F5F5;                       /* Light text on dark background */
+}
+
+/* Hover for secondary CTA */
+.btn2:hover {
+    background: #1f1f1f;                  /* Slight darkening on hover */
+    transform: translateY(-3px);          /* Same lift effect for consistency */
+}
+
+/* Featured Vehicles section container */
+.featured {
+    text-align: center;                   /* Center titles and content */
+    padding: 50px 20px;                   /* Spacing for the section */
+    background: rgba(255,255,255,0.02);   /* Very subtle translucent background to separate sections */
+    z-index: 2;                           /* Keep above the page overlay */
+}
+
+/* Vehicles container using flexbox */
+.vehicle-cards {
+    display: flex;                        /* Use flexbox for flexible card layout */
+    justify-content: center;              /* Center cards horizontally */
+    flex-wrap: wrap;                      /* Wrap cards to the next line on smaller screens */
+    gap: 20px;                            /* Gap between cards */
+    margin-top: 30px;                     /* Space above the card grid */
+}
+
+/* Individual vehicle card */
+.card1 {
+    background: rgba(245,245,245,0.06);   /* Slightly translucent card on top of dark background */
+    border-radius: 5px;                  /* Rounded corners for modern presentation */
+    padding: 15px;                        /* Inner spacing inside each card */
+    width: 45%;                         /* Fixed width for consistent card sizing */
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.4); /* Subtle shadow to lift the card off the page */
+    transition: transform 0.3s, box-shadow 0.3s; /* Smooth hover transforms */
+    z-index: 2;                           /* Ensure visible above overlay */
+}
+
+/* Hover state for vehicle card */
+.card1:hover {
+    transform: translateY(-8px);          /* Lift the card on hover for emphasis */
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.6); /* Stronger shadow for pronounced depth */
+}
+
+/* Vehicle image within the card */
+.card1 img {
+    width: 100%;                          /* Make the image fill the card width */
+    border-radius: 8px;                   /* Slight rounding to match card style */
+    margin-bottom: 10px;                  /* Space below the image before text */
+    display: block;                       /* Remove inline spacing */
+}
+
+/* Vehicle title inside the card */
+.card1 h3 {
+    margin-bottom: 5px;                   /* Space between title and description */
+    color: #FFD300;                       /* Use accent yellow for titles to catch the eye */
+    font-size: 18px;                      /* Title font size */
+}
+
+/* Vehicle description text */
+.card1 p {
+    color: #E8E8E8;                       /* Slightly dimmer text color for secondary info */
+    font-size: 14px;                      /* Smaller font for details */
+    line-height: 1.4;                     /* Comfortable reading spacing */
+}
+
+/* Footer area */
+footer {
+    text-align: center;                   /* Center footer text */
+    padding: 24px 20px;                   /* Spacing inside the footer */
+    background: #111e6c;                  /* Dark footer background to anchor the page */
+    color: white;                         /* Light text for contrast */
+    z-index: 2;                           /* Keep above overlay */
+}
+
+/* Responsive adjustments: medium screens */
+@media (max-width: 992px) {
+    h1 {
+        font-size: 48px;                  /* Reduce headline on medium screens */
+    }
+    .vehicle-card {
+        width: 220px;                     /* Slightly narrower cards on tablets */
+    }
+}
+
+/* Responsive adjustments: small screens / mobile */
+@media (max-width: 600px) {
+    nav {
+        padding: 8px 6px;                 /* Less vertical padding for compact nav */
+        flex-wrap: wrap;                  /* Allow nav links to wrap to multiple lines */
+    }
+    nav a {
+        margin: 6px 10px;                 /* Reduce horizontal spacing between links */
+        font-size: 14px;                  /* Slightly smaller nav text */
+    }
+    .animation {                           /* Hide or minimize the animation on small screens if needed */
+        display: none;                     /* Remove the underline animation to save space */
+    }
+    h1 {
+        font-size: 34px;                   /* Reduce hero heading for mobile */
+    }
+    p {
+        font-size: 16px;                   /* More readable paragraph size on small screens */
+        padding: 0 10px;                   /* Provide horizontal padding for narrow viewports */
+    }
+    .vehicle-cards {
+        gap: 12px;                         /* Smaller gaps on mobile */
+    }
+    .vehicle-card {
+        width: 100%;                       /* Make cards full-width for easy scrolling */
+        max-width: 420px;                  /* Prevent cards from being too wide on tablets */
+        margin-left: auto;                 /* Center card block horizontally */
+        margin-right: auto;                /* Center card block horizontally */
+    }
+}

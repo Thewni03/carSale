@@ -1,0 +1,196 @@
+<HTML>
+<HEAD>
+<style>
+h1{
+color:#111e6c;
+font-family: 'monoton', 'display';
+font-size:50;
+text-align:center;
+}
+
+
+body {
+    font-family: open sans, sans-serif;
+    margin: 0;
+    padding:8px;
+    background:#5f84a2;
+}
+ul.a{
+color:#111e6c;
+text-align:right;
+display:inline;
+}
+ul.b{text-align:left;
+display:inline;
+position:relative;
+color:#111e6c;
+}
+nav {
+    background: #79616f;
+    border-radius:8px;
+    font-size:0;
+    padding-top:10px;
+    position:relative;
+    margin:20px auto 0;
+    width:350px;
+    height:50px;
+    overflow: hidden;
+    float:center;
+    box-shadow:02px 3px o rgba(234,181,149, 0.8);
+}
+nav a {
+    font-size:15px;
+    position:relative;
+    line-height:50px;
+    color: white;
+    text-decoration: none;
+    text-transform:uppercase;
+    z-index:1;
+    display:inline-block;
+    text-align:center;
+}
+
+nav-animation{ 
+    position:absolute;
+    height:5px;
+    top:0;
+    bottom:0;
+    z-index:0;
+    display:inline-block;
+    background:#1abc9c;
+    border-radius;8px;
+    transition:all.5s ease 0s;
+}
+
+nav a:nth-child(1){
+    width: 100px;
+}
+nav.start.home,a:nth-child(1):hover~animation{
+     width:100px;
+     left:0;}
+nav a:nth-child(2){
+    width: 100px;
+}
+nav a:nth-child(2):hover~animation{
+     width:110px;
+     left:100px;}
+
+nav a:nth-child(3){
+    width: 100px;
+}
+nav a:nth-child(3):hover~animation{
+     width:100px;
+     left:210px;}
+p{
+
+  color:black;
+  font-size:24;
+  font-family:sans;
+}
+p3{
+color:black;
+ font-size:25;
+ font-family:merriweather;
+ text-align:center;
+}
+table {
+   color:black;
+    font-family:"comic sans ms";
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+
+th, td ,tr{
+    padding:5px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+    border-left: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+    text-align: left;
+}
+
+</style>
+<Title>Auto-Mart Car Detailing</Title>
+</HEAD>
+<Body>
+<nav>
+        <a href="#">Home</a>
+        <a href="gallery.html">Gallery</a>
+
+        <a href="contact.html">Contact</a>
+        <div class="animation home"></div>
+</nav>
+
+    <div class="automart">
+
+        <h1>Welcome to Auto-Mart</h1>
+        
+        <img src="automart a.jpg" width='400' height='200' alt="Auto-Mart Car Detailing">
+         <img src="automart b.jpg" width='400' height='200' alt="Auto-Mart Car Detailing">
+<img src="automart c.jpg" width='400' height='200' alt="Auto-Mart Car Detailing"></div>
+        
+        
+        
+            <br><p3>The Innovators of one-on-one Service for your complete satisfaction.<br>
+             Over 10 Years Experience,
+            we offer top-notch car detailing services in Sri Lanka.<br><br>
+   
+               </p3><br>
+<p align='left'><font size='5' color='black'><b>Services</b></font>
+           
+               <ul class='b'>Full Detailing</ul>
+               <ul class='b'>Quick Detailing</ul>
+               <ul class='b'>Wash and vacuum</ul>
+               <ul class='b'>cut and polish</ul>
+               <ul class='b'>Glass Cleaning</ul>
+             </p>
+          <p align='left'><font size='5' color='black'>Branches</font>
+           
+               <ul class='a'>Colombo</ul>
+               <ul class='a'>Galle</ul>
+               <ul class='a'>Kandy</ul>
+               <ul class='a'>Kurunagala</ul>
+             </p>
+            <table>
+            <table border='0.5' width='500' height='300'>
+                <tr>
+                    <th>Vehicle Type</th>
+                    <th>Full Detailing</th>    
+                    <th>Quick Detailing</th>
+                    <th>Wash & Vacuum</th>
+                    <th>Cut & Polish</th>
+                    <th>Glass Cleaning</th>
+                </tr>
+                <tr>
+                    <td>Small Car</td>
+                    <td>15000</td>
+                    <td>2000</td>
+                    <td>2000</td>
+                    <td>9500</td>
+                    <td>4000</td>
+                </tr>
+                <tr>
+                    <td>Sedan</td>
+                    <td>25000</td>
+                    <td>30000</td>
+                    <td>2500</td>
+                    <td>10500</td>
+                    <td>4000</td>
+                </tr>
+                <tr>
+                    <td>Van</td>
+                    <td>30000</td>
+                    <td>35000</td>
+                    <td>2750</td>
+                    <td>12000</td>
+                    <td>5500</td>
+                </tr>
+            </table><br><br><br>
+        </div>
+    </div>
+
+   
+</body>
+
+</html>

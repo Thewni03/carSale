@@ -1,0 +1,50 @@
+/* Reset: remove default spacing and set box-sizing for predictable sizing */
+* {                                      /* Select all elements */
+    margin: 0;                           /* Remove default outer spacing */
+    padding: 0;                          /* Remove default inner spacing */
+    box-sizing: border-box;             /* Include padding/border in element width/height */
+}
+
+/* Body: background image and base layout */
+body {
+    background-image: url("hero-bg.jpg"); 
+    /* Set page background image (file in same folder) */
+   background-color: #0D0D0D;
+    background-position: center;          /* Center the background image horizontally & vertically */
+    background-attachment: fixed;         /* Background stays fixed while content scrolls */
+    background-repeat: no-repeat;         /* Prevent the background from repeating/tile */
+    position: relative;                   /* Create a positioned parent for ::before overlays */
+    font-family: 'Open Sans', sans-serif; /* Set the default font for the page */
+                     /* Default text color (light for dark backgrounds) */
+}
+
+/* Navbar container */
+nav {
+    background: #0D0D0D;                  /* Navbar background color (deep navy) */
+    display: flex;                        /* Use flexbox for horizontal alignment of links */
+    justify-content: center;              /* Center nav links horizontally */
+    position: relative;                   /* Keep the nav positioned for the .animation element */
+    padding: 10px 0;                      /* Vertical padding: 10px, no horizontal padding */
+    z-index: 2;                           /* Ensure navbar sits above the body::before overlay */
+}
+
+/* Navbar link styles */
+nav a {
+    color: #F5F5F5;            /* Link color (pink-ish) — change to suit your brand */
+    text-decoration: none;                /* Remove underline from links */
+    margin: 0 15px;                       /* Horizontal spacing between links */
+    padding: 5px 0;                       /* Vertical padding for clickable area */
+    position: relative;                   /* Needed if we want absolute children or offsets later */
+    font-weight: bold;                    /* Make link text bold for emphasis */
+    transition: color 0.3s;               /* Smooth color transition on hover */
+    z-index: 3;                           /* Keep links above the nav animation bar */
+    font-size: 16px;                      /* Reasonable base size for navigation text */
+}
+
+/* Hover effect for nav links */
+nav a:hover {
+    color: #FFD300;                       /* Accent color on hover (teal) to indicate interactivity */
+    cursor: pointer;                      /* Show pointer cursor for clarity */
+}
+
+

@@ -1,0 +1,38 @@
+<HTML>
+<head>
+<Title>Gallery</Title>
+</head>
+<style>
+h1{
+text-align:center;
+font-size:45;
+font-family:fantasy , papyrus;
+color:#b3a3ba;
+}
+h2{
+font-size:30;
+font-family:Lucida Handwriting , cursive;
+color:#e5clcd;
+}
+</style>
+<body style="background-color:#10091D;">
+<h1>G A L L E R Y</h1>
+<h2><font size='30' color='#e5clcd'>Small Car</font></h2>
+<a href='newpage.html'><img src="smallcar a.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="smallcar b.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="smallcar c.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="smallcar d.jpg" width='300' height='200' alt="Gallery"></a>
+<br><br>
+<h2><font size='30' color='#e5clcd'>Sedan</font></h2>
+<a href='newpage.html'><img src="sedan a.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="sedan b.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="sedan c.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="sedan d.jpg" width='300' height='200' alt="Gallery"></a>
+<br><br>
+<h2><font size='30' color='#e5clcd'>Van</font></h2>
+<a href='newpage.html'><img src="van a.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="van b.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="van c.jpg" width='300' height='200' alt="Gallery"></a>
+<a href='newpage.html'><img src="van d.jpg" width='300' height='200' alt="Gallery"></a>
+</body>
+</html>
